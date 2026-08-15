@@ -1,0 +1,23 @@
+# Ignora arquivos de ambiente virtual
+.venv/
+venv/
+env/
+
+.tar
+.pdf
+
+# Ignora variáveis de ambiente e credenciais (MUITO IMPORTANTE)
+.env
+.env.local
+
+# Ignora arquivos de cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignora artefatos de dados ou logs grandes que não devem ir para o repositório
+*.csv
+*.log
+
+# Ignora checkpoints de notebooks do Jupyter
+.ipynb_checkpoints/

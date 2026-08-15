@@ -1,0 +1,8 @@
+name: clima_api
+channels:
+  - defaults
+dependencies:
+  - fastapi
+  - requests
+  - python=3.14
+prefix: /Users/evertoncesario/miniconda3/envs/clima_api

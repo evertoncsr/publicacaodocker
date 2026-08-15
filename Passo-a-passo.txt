@@ -1,0 +1,21 @@
+Gerar arquivo para ARM
+docker build --platform linux/amd64 -t clima-api .
+
+Gerar Tar
+ docker save clima-api3 > clima-api3.tar      
+
+scp para oracle
+scp -i /Users/evertoncesario/Downloads/ssh-key-2026-05-30_3.key -r clima-api3.tar ubuntu@147.15.121.167:~/
+
+ssh para oracle
+ssh -i ssh-key-2026-05-30_3.key ubuntu@147.15.121.167
+
+
+Carregar imagem
+sudo docker load < clima-api3.tar
+
+Rodar imagem
+sudo docker run -p 8000:8000 clima-api
+
+listar containers
+docker ps -a
