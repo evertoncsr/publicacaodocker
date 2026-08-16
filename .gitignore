@@ -3,8 +3,8 @@
 venv/
 env/
 
-.tar
-.pdf
+*.tar
+*.pdf
 
 # Ignora variáveis de ambiente e credenciais (MUITO IMPORTANTE)
 .env
